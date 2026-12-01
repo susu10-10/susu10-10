@@ -3,9 +3,9 @@
 
 # Success Chukwu (Su)
 
-**DevSecOps & Cloud Security Engineer** 
+**Platform & DevSecOps Engineer** 
 
-Zero-Trust · Kubernetes · AWS · Building Toward AI Security 🤖
+AWS + Azure · Kubernetes · Terraform · GitOps · Building secure, automated cloud platforms 🔐
 
 <br/>
 
@@ -24,18 +24,17 @@ Zero-Trust · Kubernetes · AWS · Building Toward AI Security 🤖
 
 ```yaml
 Name        : Su
-Role        : DevSecOps Engineer & Cloud Security Engineer | Platform Engineer
-Focus       : Zero-Trust Architecture · Cloud Security Automation· Supply-Chain Security
-Growing Into: AI Security, LLM guardrails, prompt injection defense, policy enforcement
-Available   : Open to DevSecOps | Platform | Cloud Security roles |
+Role        : Platform & DevSecOps Engineer | Cloud Engineer
+Clouds      : AWS + Azure
+Focus       : Secure delivery · Zero-trust platforms · Supply-chain security · Policy as code
+Growing Into: Secure AI platforms: LLM gateways, guardrails, prompt-injection defence
 ```
 
 - 🔐 I design and ship zero-trust cloud platforms, signed and verified container images, policy enforced at admission time.
 - 🛡️ I believe security should be shifted left and automated, not bolted, on every project I ship has scanning, signing, and policy gates built into CI/CD from day one.
-- 🤖 Currently expanding into AI security, hands-on with prompt injection testing and LLM policy enforcement pipelines, applying the same automation-first instincts to a new attack surface.
+- 🤖 Expanding into AI security, hands-on with prompt injection testing and LLM policy enforcement pipelines, applying the same automation-first instincts to a new attack surface.
 - 👯 Open to collaborating on open-source DevSecOps and cloud security tooling.
-- 💬 Ask me about zero-trust networking, Kubernetes hardening, supply-chain security, or AI/LLM security.
-- 🧭 The best security team is the one that makes it easier to do the right thing than the wrong thing.
+- 🧭 The best platform makes the secure way the easy way.
 
 ---
 
@@ -44,7 +43,11 @@ Available   : Open to DevSecOps | Platform | Cloud Security roles |
 
 **Cloud & Infrastructure**
 
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazon-aws&logoColor=white) ![DigitalOcean](https://img.shields.io/badge/DigitalOcean-0080FF?style=flat-square&logo=digitalocean&logoColor=white) ![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white) ![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=flat-square&logo=ansible&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazon-aws&logoColor=white) ![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white) ![DigitalOcean](https://img.shields.io/badge/DigitalOcean-0080FF?style=flat-square&logo=digitalocean&logoColor=white) ![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white) ![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=flat-square&logo=ansible&logoColor=white)
+
+**Identity & Access**
+ 
+![Microsoft Entra ID](https://img.shields.io/badge/Microsoft_Entra_ID-0078D4?style=flat-square&logo=microsoft&logoColor=white) ![AWS IAM](https://img.shields.io/badge/AWS_IAM-DD344C?style=flat-square&logo=amazon-aws&logoColor=white) ![OIDC](https://img.shields.io/badge/OIDC_Federation-F78C40?style=flat-square&logo=openid&logoColor=white) ![Active Directory](https://img.shields.io/badge/Active_Directory-0078D4?style=flat-square&logo=windows&logoColor=white)
 
 **Containers & Kubernetes**
 
@@ -66,9 +69,9 @@ Available   : Open to DevSecOps | Platform | Cloud Security roles |
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnu-bash&logoColor=white) ![YAML](https://img.shields.io/badge/YAML-CB171E?style=flat-square)
 
-**Monitoring & Observability**
+**Monitoring & Observability**`
 
-![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white) ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white) ![Wazuh](https://img.shields.io/badge/Wazuh-1A2C4E?style=flat-square) ![Loki](https://img.shields.io/badge/Loki-F5A623?style=flat-square) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white) ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white) ![Azure Monitor](https://img.shields.io/badge/Azure_Monitor-0078D4?style=flat-square&logo=microsoftazure&logoColor=white) ![CloudWatch](https://img.shields.io/badge/CloudWatch-FF4F8B?style=flat-square&logo=amazon-aws&logoColor=white) ![Wazuh](https://img.shields.io/badge/Wazuh-1A2C4E?style=flat-square) ![Loki](https://img.shields.io/badge/Loki-F5A623?style=flat-square) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 
 
 ## 🏅 Certifications
@@ -80,11 +83,18 @@ Available   : Open to DevSecOps | Platform | Cloud Security roles |
 [![AWS Serverless](https://img.shields.io/badge/AWS_-Serverless_Demonstrated-6A1B9A?style=flat-square&logo=amazonwebservices&logoColor=white)](https://www.credly.com/badges/b8271b42-482b-4901-85a2-e865e21382ca)
 [![AWS Incident Response](https://img.shields.io/badge/AWS_-Incident_Response_Demonstrated-6A1B9A?style=flat-square&logo=amazonwebservices&logoColor=white)](https://www.credly.com/badges/6c0895c8-cbf3-4434-adac-ff333b1fb58d)
 
-
+**Microsoft Azure & GitHub**
+ 
+[![Azure Administrator Associate](https://img.shields.io/badge/Microsoft_Certified-Azure_Administrator_Associate-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)](https://learn.microsoft.com/api/credentials/share/en-us/su-4514/8D7ADCD71CB4F7DA?sharingId=E01833103CBEAE47)
+[![Applied Skills: Entra](https://img.shields.io/badge/Applied_Skills-Identities_%26_Access_with_Microsoft_Entra-50E6FF?style=flat-square&logo=microsoft&logoColor=black)](https://learn.microsoft.com/api/credentials/share/en-us/su-4514/E7B0C5A1117DB005?sharingId=E01833103CBEAE47)
+[![Applied Skills: Networking](https://img.shields.io/badge/Applied_Skills-Secure_Access_with_Azure_Networking-50E6FF?style=flat-square&logo=microsoft&logoColor=black)](https://learn.microsoft.com/api/credentials/share/en-us/su-4514/621AFB3F1D7615A7?sharingId=E01833103CBEAE47)
+[![Applied Skills: Storage](https://img.shields.io/badge/Applied_Skills-Secure_Azure_Files_%26_Blob_Storage-50E6FF?style=flat-square&logo=microsoft&logoColor=black)](https://learn.microsoft.com/api/credentials/share/en-us/su-4514/645D1D4D75594FDC?sharingId=E01833103CBEAE47)
+[![Applied Skills: Monitor](https://img.shields.io/badge/Applied_Skills-Deploy_%26_Configure_Azure_Monitor-50E6FF?style=flat-square&logo=microsoft&logoColor=black)](https://learn.microsoft.com/api/credentials/share/en-us/su-4514/E0CB6F06448D3B72?sharingId=E01833103CBEAE47)
+[![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-181717?style=flat-square&logo=github-actions&logoColor=white)](https://learn.microsoft.com/api/credentials/share/en-us/su-4514/FEBD91D02A3F54CD?sharingId=E01833103CBEAE47) [![GitHub Foundations](https://img.shields.io/badge/GitHub_Foundations-181717?style=flat-square&logo=github&logoColor=white)](https://learn.microsoft.com/api/credentials/share/en-us/su-4514/C16AF38158A58D85?sharingId=E01833103CBEAE47)
 
 **Security & Cloud-Native**
 
-[![CompTIA Security+](https://img.shields.io/badge/CompTIA_Security+-CC0000?style=flat-square)](https://www.credly.com/badges/4e6ceeaf-9fed-4391-92f0-db19cdbc0d40/public_url) [![ISC2 CC](https://img.shields.io/badge/ISC2_CC-000000?style=flat-square)](https://www.credly.com/badges/07c8d9d4-110f-4164-b9a7-6f6ad976471e/public_url) [![Google Cybersecurity](https://img.shields.io/badge/Google_Cybersecurity-4285F4?style=flat-square&logo=google&logoColor=white)](https://www.credly.com/badges/dec3dab2-d159-40d9-b462-0f1d19d170fd/public_url) [![CKAD](https://img.shields.io/badge/CKAD-326CE5?style=flat-square&logo=kubernetes&logoColor=white)](https://www.credly.com/badges/a7c524fe-d840-492e-aad2-b82317ddabf6/public_url) [![KCNA](https://img.shields.io/badge/KCNA-326CE5?style=flat-square&logo=kubernetes&logoColor=white)](https://www.credly.com/badges/b85a0eb5-87f5-4567-a8a7-9fe7b7eff65d/public_url) [![Terraform Associate](https://img.shields.io/badge/Terraform_Associate-7B42BC?style=flat-square&logo=terraform&logoColor=white)](https://www.credly.com/badges/35b5a2fc-d497-42a8-bb21-dbaaba952338/public_url) [![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-181717?style=flat-square&logo=github-actions&logoColor=white)](https://learn.microsoft.com/api/credentials/share/en-us/su-4514/FEBD91D02A3F54CD?sharingId=E01833103CBEAE47) [![GitHub Foundations](https://img.shields.io/badge/GitHub_Foundations-181717?style=flat-square&logo=github&logoColor=white)](https://learn.microsoft.com/api/credentials/share/en-us/su-4514/C16AF38158A58D85?sharingId=E01833103CBEAE47)
+[![CompTIA Security+](https://img.shields.io/badge/CompTIA_Security+-CC0000?style=flat-square)](https://www.credly.com/badges/4e6ceeaf-9fed-4391-92f0-db19cdbc0d40/public_url) [![ISC2 CC](https://img.shields.io/badge/ISC2_CC-000000?style=flat-square)](https://www.credly.com/badges/07c8d9d4-110f-4164-b9a7-6f6ad976471e/public_url) [![Google Cybersecurity](https://img.shields.io/badge/Google_Cybersecurity-4285F4?style=flat-square&logo=google&logoColor=white)](https://www.credly.com/badges/dec3dab2-d159-40d9-b462-0f1d19d170fd/public_url) [![CKAD](https://img.shields.io/badge/CKAD-326CE5?style=flat-square&logo=kubernetes&logoColor=white)](https://www.credly.com/badges/a7c524fe-d840-492e-aad2-b82317ddabf6/public_url) [![KCNA](https://img.shields.io/badge/KCNA-326CE5?style=flat-square&logo=kubernetes&logoColor=white)](https://www.credly.com/badges/b85a0eb5-87f5-4567-a8a7-9fe7b7eff65d/public_url) [![Terraform Associate](https://img.shields.io/badge/Terraform_Associate-7B42BC?style=flat-square&logo=terraform&logoColor=white)](https://www.credly.com/badges/35b5a2fc-d497-42a8-bb21-dbaaba952338/public_url) 
 
 
 ## 🚀 Featured Projects
